@@ -18,3 +18,6 @@ wheels/
 
 # ADK artifacts
 .adk/
+
+# Node modules
+node_modules/
